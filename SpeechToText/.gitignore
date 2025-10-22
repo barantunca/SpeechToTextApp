@@ -1,0 +1,28 @@
+# Visual Studio C# projesi için standart dosyalar
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.dll
+*.obj
+*.exe
+*.pdb
+*.nupkg
+*.nuget.props
+*.nuget.targets
+
+# Proje çalışma klasörlerini yoksay
+[Bb]in/
+[Oo]bj/
+[Rr]elease/
+[Dd]ebug/
+
+# Visual Studio sistem klasörleri
+.vs/
+packages/
+
+# Vosk Model Klasörünü Yoksay (EN ÖNEMLİSİ)
+model/
+
+# Windows sistem dosyaları
+Thumbs.db
